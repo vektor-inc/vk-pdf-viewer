@@ -25,4 +25,5 @@ vkPdfViewer::enqueue_swiper();
 
 ## Change log
 
+* [ 開発環境 ] 開発用 PC で使う Node.js を 2026年12月のセキュリティ修正版 24.24.0 に更新
 * [ 開発環境 ] Node.js のバージョン指定を package.json の volta から .node-version へ移行
